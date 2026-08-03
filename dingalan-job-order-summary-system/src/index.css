@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  header, sidebar, aside, nav, button:not(.print-keep) {
+    display: none !important;
+  }
+  @page {
+    size: landscape;
+    margin: 10mm;
+  }
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Dingalan Job Order Summary System",
+  "description": "Job Order Contract Summary and Management System for the Municipality of Dingalan, Aurora",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
